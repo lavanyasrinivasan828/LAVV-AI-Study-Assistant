@@ -151,6 +151,14 @@ st.markdown("""
     }
 
 
+   /* ---------- CHAT TEXT ---------- */
+
+[data-testid="stChatMessage"] .stMarkdown,
+[data-testid="stChatMessage"] .stMarkdown p,
+[data-testid="stChatMessage"] .stMarkdown li {
+    color: #222222 !important;
+}
+
     /* ---------- KEYWORDS ---------- */
 
     strong {
