@@ -32,7 +32,7 @@ st.set_page_config(
 st.markdown("""
 <style>
 
-    /* ---------- BACKGROUND ---------- */
+        /* ---------- BACKGROUND ---------- */
 
     .stApp {
         background: linear-gradient(
@@ -44,6 +44,17 @@ st.markdown("""
     }
 
 
+    /* ---------- NORMAL TEXT ---------- */
+
+    .stApp,
+    .stMarkdown,
+    .stMarkdown p,
+    .stMarkdown li {
+        color: #222222 !important;
+    }
+
+
+  
     /* ---------- HEADER ---------- */
 
     .lavv-title {
