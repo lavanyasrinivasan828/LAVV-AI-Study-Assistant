@@ -201,12 +201,21 @@ st.markdown("""
     }
 
 
-    /* ---------- CHAT INPUT ---------- */
+/* ---------- CHAT INPUT ---------- */
 
-    [data-testid="stChatInput"] {
+[data-testid="stChatInput"] {
+    border-radius: 16px;
+    background-color: #ffffff !important;
+}
 
-        border-radius: 16px;
-    }
+[data-testid="stChatInput"] textarea {
+    color: #222222 !important;
+    background-color: #ffffff !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #777777 !important;
+}
 
 
     /* ---------- FOOTER ---------- */
